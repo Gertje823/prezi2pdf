@@ -44,6 +44,10 @@ def download_presentation(id):
         pass
     content = []
     i = 0
+    if 'steps' not in data:
+        print("Error: 'steps' not found in API response. The presentation might be private or the API format changed.")
+        print("Full API response:", json.dumps(data, indent=4))  # Debugging
+        return
     total = len(data['steps'])
     for frame in data['steps']:
         r = requests.get(frame['images'][0]['url'])
