@@ -67,7 +67,7 @@ elif "prezi.com/i/" in args.url:
 elif "prezi.com/" in args.url:
     download_presentation(id)
 else:
-    print("Please provide a valid prezi URL")
+    print("https://prezi.com/p/edit/vk713bm8qr-k/")
 
 
 
